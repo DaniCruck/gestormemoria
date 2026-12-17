@@ -1,0 +1,6 @@
+# P3 y P4 no caben al llegar y esperan en la cola
+P1 0 1200 4
+P2 0 600 6
+P3 1 500 2
+P4 2 300 3
+P5 3 200 1

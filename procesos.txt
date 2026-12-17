@@ -1,0 +1,9 @@
+# <Proceso> <Instante_llegada> <Memoria_requerida> <Tiempo_de_ejecución>
+P1 0 300 4
+P2 1 200 3
+P3 2 650 5
+P4 3 450 2
+P5 4 900 3
+P6 5 250 4
+P7 6 1100 2
+P8 7 150 3

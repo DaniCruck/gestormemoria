@@ -1,0 +1,3 @@
+# Ejemplo del enunciado
+P1 0 300 4
+P2 1 200 3

@@ -1,0 +1,8 @@
+# Mejor hueco y peor hueco colocan E y F en sitios distintos
+A 0 400 2
+B 0 200 10
+C 0 1000 2
+D 0 400 10
+E 3 300 4
+F 3 600 4
+G 4 400 2

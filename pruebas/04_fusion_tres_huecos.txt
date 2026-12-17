@@ -1,0 +1,6 @@
+# A y C salen en t=2, B en t=3: se fusionan los tres en un hueco de 1500
+A 0 500 2
+B 0 500 3
+C 0 500 2
+D 0 500 6
+E 4 1500 2

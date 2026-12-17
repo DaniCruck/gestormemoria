@@ -1,0 +1,5 @@
+# Memoria exactamente llena (2000) y procesos esperando
+P1 0 1000 3
+P2 0 1000 5
+P3 1 2000 2
+P4 1 100 1

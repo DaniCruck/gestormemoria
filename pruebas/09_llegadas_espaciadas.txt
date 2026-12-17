@@ -1,0 +1,4 @@
+# Huecos de tiempo sin actividad entre llegadas
+P1 0 300 2
+P2 10 700 3
+P3 50 2000 1
